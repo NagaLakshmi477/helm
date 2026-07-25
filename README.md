@@ -28,3 +28,22 @@ ex: I want to change deployement file values for replica. we need to create a se
 {{ .Values.deployement.replicas }}
 
 helm install nginx . --> . means pwd
+
+helm list 
+nginx is running in default namespace
+
+helm upgrade nginx . ---> upgrade to latest version
+to check running --> helm list
+helm histroy nginx --> to check histroy based opn revisons
+helm rollback nginx ---> It will rollback to previous version
+helm unistall nginx --> for unstallation
+
+It is useful for CICD automation
+
+add helm repo and install the applcations charts
+
+Roboshop
+==============
+1.for statefull set we need install drivers
+2.add permission to ec2
+3.create storage class
