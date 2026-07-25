@@ -1,0 +1,31 @@
+apiVersion: apps/v1
+kind: Deployment
+
+metadata:
+  name: nginx
+  labels:
+    purpose: dp-demo
+    project: roboshop
+    app: nginx
+
+spec:
+  replicas: {{ Values.deployment.replicas }}
+
+  selector:
+    matchLabels:
+      purpose: dp-demo
+      project: roboshop
+      app: nginx
+
+  template:
+    metadata:
+      labels:
+        purpose: dp-demo
+        project: roboshop
+        app: nginx
+
+    spec:
+      containers:
+        - name: nginx
+          image: nginx:{{ Values.deployment.imageVersion }}
+    # here version only commonly changing we can update version dynamically using placeholders
