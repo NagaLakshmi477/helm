@@ -25,6 +25,6 @@ how to use helm
 -  values.yaml
 we have synatx for placehloders
 ex: I want to change deployement file values for replica. we need to create a section on values file 
-{{ Values.deployement.replicas }}
+{{ .Values.deployement.replicas }}
 
 helm install nginx . --> . means pwd

@@ -9,7 +9,7 @@ metadata:
     app: nginx
 
 spec:
-  replicas: {{ Values.deployment.replicas }}
+  replicas: {{ .Values.deployment.replicas }}
 
   selector:
     matchLabels:
@@ -27,5 +27,5 @@ spec:
     spec:
       containers:
         - name: nginx
-          image: nginx:{{ Values.deployment.imageVersion }}
+          image: nginx:{{ .Values.deployment.imageVersion }}
     # here version only commonly changing we can update version dynamically using placeholders
