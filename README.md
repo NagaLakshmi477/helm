@@ -42,8 +42,3 @@ It is useful for CICD automation
 
 add helm repo and install the applcations charts
 
-Roboshop
-==============
-1.for statefull set we need install drivers
-2.add permission to ec2
-3.create storage class
